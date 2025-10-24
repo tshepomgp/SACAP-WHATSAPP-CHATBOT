@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/f9692ee6-ff2b-4e75-bd59-d0a9b66f1793/resourceGroups/rg_whatsappApi/providers/Microsoft.Web/sites/whatsAppApiBot",
+    "appService.deploySubpath": "src"
+}
